@@ -1,0 +1,3 @@
+app/data
+!app/data/downloads/stations_haltestellen.csv
+app/testing

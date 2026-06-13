@@ -1,0 +1,15 @@
+version: '3'
+services:
+  jbbahn:
+    build:
+      context: .
+      dockerfile: Dockerfile_full
+    container_name: jbbahn_full
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./app/data:/app/data
+      - /etc/localtime:/etc/localtime:ro  # set localtime to machine local time
+    ports:
+      - '8000:8000'
